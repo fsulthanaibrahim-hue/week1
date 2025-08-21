@@ -1,0 +1,24 @@
+p::first-line {
+    color:steelblue;
+    font-style: italic;
+}
+
+h1::first-letter {
+    color: brown;
+    font-size: 30px;
+}
+
+h2::before {
+    content:  "The";
+    color: cadetblue;
+}
+
+h3::after {
+    content: "CSS";
+    color: cadetblue;
+}
+
+/* h4::selection {
+    color: coral;
+    background-color: cornsilk;
+} */

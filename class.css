@@ -1,0 +1,25 @@
+h1:hover {
+    color: red;
+    font-size: 40px;
+}
+
+h2:active {
+    color: blue;
+    font-style: italic;
+}
+
+input:focus {
+    background-color: aquamarine;
+    border: 3px dotted darkcyan;
+    border-radius: 10px;
+}
+
+a:link {
+    color: blueviolet;
+    font-size: larger;
+}
+
+a:visited {
+    color: green;
+    font-size: larger;
+}
